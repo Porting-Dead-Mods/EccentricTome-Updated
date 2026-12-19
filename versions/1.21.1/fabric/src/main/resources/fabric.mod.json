@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "${description}",
+  "authors": [
+    "EccentricVamp",
+    "Thepigcat76",
+    "Leclowndu93150"
+  ],
+  "contributors": [
+    "Vazkii for the original idea"
+  ],
+  "contact": {
+    "sources": "https://github.com/Porting-Dead-Mods/EccentricTome-Updated",
+    "issues": "https://github.com/Porting-Dead-Mods/EccentricTome-Updated/issues"
+  },
+  "license": "${license}",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "website.eccentric.tome.fabric.EccentricTomeFabric"
+    ],
+    "client": [
+      "website.eccentric.tome.fabric.EccentricTomeFabricClient"
+    ]
+  },
+  "mixins": [
+    "${mod_id}.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${fabric_loader_version}",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "java": ">=${java_version}"
+  }
+}

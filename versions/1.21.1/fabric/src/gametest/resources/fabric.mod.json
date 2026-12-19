@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "eccentrictome_gametest",
+  "version": "1.0.0",
+  "name": "Eccentric Tome Game Tests",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": [
+      "website.eccentric.tome.gametest.fabric.EccentricTomeFabricGameTests"
+    ]
+  },
+  "depends": {
+    "eccentrictome": "*",
+    "fabric-gametest-api-v1": "*"
+  }
+}
